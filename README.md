@@ -32,13 +32,19 @@ running?
 ```bash or any shell
 git clone https://github.com/Ajbrinkmann/Ahmet-Abacus-CS193-Final-Project
 cd Ahmet-Abacus-CS193-Final-Project
+cd src
 ```
 
 ## Usage
 
 How to actually run the thing, with examples.
 
-Run the program by typing 'java newGame.java' in the terminal
+Run the program by typing 'java Game.java' in the terminal
+This will run through one instance of the game and handle all log updates, then terminate
+
+## Video
+
+Youtube Link: [https://youtu.be/Wa4lg6JkThA?si=Oy9hDBDKHvjYoaFR](url)
 
 ## Roadmap
 
@@ -46,7 +52,7 @@ Features you haven't built yet but plan to (pull these from your
 "Schedule" quadrant in the Eisenhower Matrix).
 
 - [ ] Discord Implementation
-- [ ] Computer Opponent
+- [x] Computer Opponent (Completed)
 
 ## Author
 

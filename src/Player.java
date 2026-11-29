@@ -5,6 +5,16 @@ import java.io.InputStreamReader;
 import java.io.IOException;
 import java.io.FileWriter;
 import java.io.FileReader;
+/**
+ * Ahmet's Abacus
+ * 
+ * This holds the Player class which is responsible for updating the player 
+ * log using information from the game log
+ * 
+ * @author Alden Brinkmann
+ * 
+ * @version November 28, 2026
+ */
 public class Player {
     private double winRate;
     private int mostCommonNumber;

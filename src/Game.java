@@ -6,6 +6,17 @@ import java.io.IOException;
 import java.io.Console;
 import java.io.FileWriter;
 import java.io.FileReader;
+/**
+ * Ahmet's Abacus
+ * 
+ * This holds the Game class which includes everything related to the running of the 
+ * number guessing game Ahmet's Abacus.
+ * There are methods for setup, gameplay, and ending the game/updating the game log
+ * 
+ * @author Alden Brinkmann
+ * 
+ * @version November 28, 2026
+ */
 public class Game {
     //SETUP
     private String player1Name;

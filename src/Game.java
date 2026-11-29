@@ -23,7 +23,7 @@ public class Game {
         while (true) {
             try {
                 digitCount = Integer.parseInt(IO.readln("Enter desired digit count: "));
-                if (digitCount > 0) {
+                if (digitCount > 0 && digitCount < 10) {
                 break;
                 }
                 IO.println("Not an accepted digit count.");

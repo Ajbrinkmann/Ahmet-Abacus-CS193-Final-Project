@@ -1,6 +1,6 @@
 # Ahmet Abacus
 
-This program is a 2-player number guessing game that stores game scores and player stats to logs
+This program is a 2-player number guessing game that stores game scores and player stats to logs.
 
 ## The Problem
 
@@ -39,12 +39,13 @@ cd src
 
 How to actually run the thing, with examples.
 
-Run the program by typing 'java Game.java' in the terminal
-This will run through one instance of the game and handle all log updates, then terminate
+Run the program by typing 'java Game.java' in the terminal.
 
-## Video
+This will run through one instance of the game and handle all log updates, then terminate.
 
-Youtube Link: [https://youtu.be/Wa4lg6JkThA?si=Oy9hDBDKHvjYoaFR](url)
+View logs by typing "Get-Content -Path" (powershell) OR "cat" (bash) OR "type" (command prompt) followed by "GameLog.csv" or "PlayerLog.csv".
+
+Example instance of game found at this YouTube Link: [https://youtu.be/Wa4lg6JkThA?si=Oy9hDBDKHvjYoaFR](url)
 
 ## Roadmap
 

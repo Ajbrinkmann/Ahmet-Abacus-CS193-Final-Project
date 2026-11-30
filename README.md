@@ -43,7 +43,7 @@ Run the program by typing 'java Game.java' in the terminal.
 
 This will run through one instance of the game and handle all log updates, then terminate.
 
-View logs by typing "Get-Content -Path" (powershell) OR "cat" (bash) OR "type" (command prompt) followed by "GameLog.csv" or "PlayerLog.csv".
+View logs by typing "Get-Content -Path" (PowerShell) OR "cat" (bash) OR "type" (command prompt) followed by "GameLog.csv" or "PlayerLog.csv" (quotation marks needed for PowerShell and command prompt; not for bash).
 
 Example instance of game found at this YouTube Link: [https://youtu.be/Wa4lg6JkThA?si=Oy9hDBDKHvjYoaFR](url)
 
